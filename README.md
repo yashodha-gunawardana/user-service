@@ -291,10 +291,3 @@ ServiceHub/
 
 ---
 
-## 👨‍💻 Author
-
-Yashoda Gunawardhana
-
-Student ID: 241711077
-
-Project: ServiceHub - Home Service Request System
