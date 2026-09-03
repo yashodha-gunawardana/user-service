@@ -274,20 +274,5 @@ ServiceHub/
         └── user-service/
 ```
 
----
 
-## 📌 Project Status
-
-- Java 25: ✅
-- Spring Boot: ✅
-- MySQL: ✅
-- Spring Data JPA: ✅
-- Eureka Client: ✅
-- Config Client: ✅
-- Validation: ✅
-- Password Security: ✅
-- GitHub Repository: ✅
-- GCP Deployment: ⏳
-
----
 
